@@ -8,13 +8,13 @@ On UNIX systems, the file must be called .kalenji_readerrc file and placed in yo
 
 For example, for a user called toto, the configuration file will be:
 
-`/home/toto/.kalenjirc`
+    /home/toto/.kalenjirc
 
 On Windows, the file must be named kalenji_reader.conf and put in %USERPROFILE%. 
 
 For example, on Windows 7, for a user called toto:
 
-`C:\Users\toto\kalenji_reader.conf`
+    C:\Users\toto\kalenji_reader.conf
 
 Alternatively, you place and name your file however/wherever you want and pass it to kalenji_reader by using -c option.
 

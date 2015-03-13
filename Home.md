@@ -13,7 +13,7 @@ The GPX files produced have been tested in:
 
 **Main functionalities are:**
  * import data from watch or from GPX files
- * export data to GPX, Fitlog, KML, HTML, JPG ...
+ * export data to GPX, TCX, Fitlog, KML, HTML, JPG ...
  * automatically fix elevation information using Google Elevation API
  * upload route from your computer to the watch
  * replay your session in 3D in Google Earth

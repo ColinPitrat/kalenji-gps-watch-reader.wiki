@@ -34,6 +34,7 @@ OnMove 510 and 710 are recognized as USB mass storage device. You should be able
 Then put the following in your configuration file:
 
 `source=Path`
+
 `path=/mnt/point/of/your/device`
 
 ###Device type

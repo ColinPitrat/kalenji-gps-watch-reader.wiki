@@ -27,15 +27,14 @@ OnMove100 doesn't offer the possibility to delete sessions. The memory managemen
 
 To only import new sessions by default, you can put the following in your configuration file:
 
-`import=new`
+    import=new
 
 ###Support of OnMove 510 and OnMove 710
 OnMove 510 and 710 are recognized as USB mass storage device. You should be able to configure your computer to automatically mount it at some place of your choice. 
 Then put the following in your configuration file:
 
-`source=Path`
-
-`path=/mnt/point/of/your/device`
+    source=Path
+    path=/mnt/point/of/your/device
 
 ###Device type
 **Name:** device
@@ -62,7 +61,7 @@ Supported devices are:
 
 You can configure the directory where the imported file will be put. For example, if the user toto wants the import to be done in a subdirectory Running of his home directory, he will put the following in his configuration file:
 
-`directory=/home/toto/Running`
+    directory=/home/toto/Running
 
 ###Default import behavior
 **Name:** import
@@ -71,11 +70,11 @@ You can configure the directory where the imported file will be put. For example
 
 You can decide whether you prefer to:
   * be prompted for sessions to import each time you run kalenji_import
-`import=ask`
+    import=ask
   * import all sessions available on the watch 
-`import=all`
+    import=all
   * import only sessions for which not all output formats requested already exist
-`import=new`
+    import=new
 
 ###Default trigger type
 **Name:** trigger

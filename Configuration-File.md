@@ -7,16 +7,14 @@ You can modify the default behavior of kalenji_reader by creating a configuratio
 On UNIX systems, the file must be called .kalenji_readerrc file and placed in your home directory. 
 
 For example, for a user called toto, the configuration file will be:
-`
-/home/toto/.kalenjirc
-`
+
+`/home/toto/.kalenjirc`
 
 On Windows, the file must be named kalenji_reader.conf and put in %USERPROFILE%. 
 
 For example, on Windows 7, for a user called toto:
-`
-C:\Users\toto\kalenji_reader.conf
-`
+
+`C:\Users\toto\kalenji_reader.conf`
 
 Alternatively, you place and name your file however/wherever you want and pass it to kalenji_reader by using -c option.
 
@@ -25,21 +23,18 @@ Alternatively, you place and name your file however/wherever you want and pass i
 ###Support of OnMove100
 OnMove100 doesn't offer the possibility to delete sessions. The memory management is automatic, the watch erasing the oldest session to record a new one when it's full.
 
-**In order to not loose data, ** download regularly sessions from your watch to your computer.
+**In order to not loose data**, download regularly sessions from your watch to your computer.
 
 To only import new sessions by default, you can put the following in your configuration file:
-`
-import=new
-`
+
+`import=new`
 
 ###Support of OnMove 510 and OnMove 710
 OnMove 510 and 710 are recognized as USB mass storage device. You should be able to configure your computer to automatically mount it at some place of your choice. 
 Then put the following in your configuration file:
-`
-source=Path
 
-path=/mnt/point/of/your/device
-`
+`source=Path`
+`path=/mnt/point/of/your/device`
 
 ###Device type
 **Name:** device

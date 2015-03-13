@@ -2,7 +2,7 @@ Welcome to the kalenji-gps-watch-reader wiki!
 
 This tool allows to import data from some running watches.
 
-It creates GPX and Fitlog files that should be usable with any software supporting GPX or Fitlog file formats.
+It creates GPX, TCX and Fitlog files that should be usable with any software supporting those file formats.
 
 The GPX files produced have been tested in:
   * [pytrainer] (https://sourceforge.net/apps/trac/pytrainer)

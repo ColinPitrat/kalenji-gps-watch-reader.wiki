@@ -6,8 +6,9 @@ To retrieve sources from git repository and build the software, you can use the 
     cd kalenji-gps-watch-reader
     make
 
+If you don't want to install git, you can retrieve a zip file of the repository from the project page by clicking on 'Download ZIP' button.
+
 Note that some dependencies are needed to build the software. You need to install the following package with your distribution's package manager:
- * git
  * make
  * gcc
  * libusb

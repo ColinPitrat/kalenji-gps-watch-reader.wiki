@@ -60,6 +60,7 @@ See [[Frequently Asked Questions]] for how to create a GPX file.
 In case you encounter a core and you want to report it, you will need to use debug mode to produce a file containing debug information. You may want to build a separate version from the software in a different directory to ensure you have the last version and to not interfere with your usual working directories and configuration.
 
 Typically:
+
     mkdir debug_kalenji_reader
     cd debug_kalenji_reader
     git clone https://github.com/ColinPitrat/kalenji-gps-watch-reader.git

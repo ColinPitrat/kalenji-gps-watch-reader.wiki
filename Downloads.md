@@ -141,7 +141,8 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**Size**_: 44.1 kB<br/>
  _**SHA1 checksum**_: 0f564d97ab32b75407712bdd6708ef04143b60ff
 
-  Support of Keymaze 700 Trail.<br/>
+  Support of Keymaze 700 Trail.
+
   Fix a few issues.
 
 **Version 4.4**
@@ -151,7 +152,8 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**Size**_: 38.6 kB<br/>
  _**SHA1 checksum**_: 45c0a850c955ffb5c59bd1efa26622143aa79894
 
-  New CSV output format with script to create comparison of sessions.<br/>
+  New CSV output format with script to create comparison of sessions.
+
   Fix many issues.
 
 **Version 4.3**
@@ -189,9 +191,9 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**SHA1 checksum**_: d21f829251368e70fa8cf253ab090b1a9bface4e
 
   Three main new things in this version:
-   ** support of Fitlog output format
-   ** support of CW Kalenji 500 SD watch (no GPS, just a podometer and a heartrate belt)
-   ** autodetection of device
+   * support of Fitlog output format
+   * support of CW Kalenji 500 SD watch (no GPS, just a podometer and a heartrate belt)
+   * autodetection of device
 
 **Version 3.1**
 
@@ -210,16 +212,16 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**SHA1 checksum**_: e570568dbc03af013095a1af786692502463b7f1
 
   Two main new things in this version:
-   ** the import of sessions from the computer to the watch. It is limited to route having less than 200 points.
-   ** the !FixElevation filter that uses !GoogleMap API to determine the elevation instead of relying on the data given by the watch. This is usually much more precise.
+   * the import of sessions from the computer to the watch. It is limited to route having less than 200 points.
+   * the FixElevation filter that uses GoogleMap API to determine the elevation instead of relying on the data given by the watch. This is usually much more precise.
 
   This version also contains some bug fixes and few improvements.
 
 **Version 2.0**
 
- _**Link**_: [kalenji-gps-watch-reader-2.0.tar.gz] (https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-2.0.tar.gz)<br/>
- _**Release date**_: Jan 28, 2012<br/>
- _**Size**_: 23.8 kB<br/>
+ _**Link**_: [kalenji-gps-watch-reader-2.0.tar.gz] (https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-2.0.tar.gz)
+ _**Release date**_: Jan 28, 2012
+ _**Size**_: 23.8 kB
  _**SHA1 checksum**_: 7952ef81ae5c5c4c218656aebcded81ad946d3c1
 
   Massive redesign since version 1. Provides various filters and outputs. Also includes some bug fixes.

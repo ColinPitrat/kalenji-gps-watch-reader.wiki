@@ -33,7 +33,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.9.1**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.9.1_win.zip] (kipalenji-gps-watch-reader-4.9.1_win.z)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.9.1_win.zip] (kalenji-gps-watch-reader-4.9.1_win.zip)<br/>
  _**Release date**_: Aug 23, 2014<br/>
  _**Size**_: 9.8 MB<br/>
  _**SHA1 checksum**_: 18686eca567117519ed349415e8e09596e465fb0
@@ -42,7 +42,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.9**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.9_win.zip] (kipalenji-gps-watch-reader-4.9_win.z)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.9_win.zip] (kalenji-gps-watch-reader-4.9_win.zip)<br/>
  _**Release date**_: Aug 19, 2014<br/>
  _**Size**_: 9.8 MB<br/>
  _**SHA1 checksum**_: 737d144bfc31ed37180f85d057c3d10af98d09eb
@@ -51,7 +51,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.8**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.8_win.zip] (kipalenji-gps-watch-reader-4.8_win.z)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.8_win.zip] (kalenji-gps-watch-reader-4.8_win.zip)<br/>
  _**Release date**_: Aug 3, 2014<br/>
  _**Size**_: 9.8 MB<br/>
  _**SHA1 checksum**_: e3e213485c1b676fba8d5497a813e1b41ca662d1
@@ -60,7 +60,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.7**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.7_win.zip] (kipalenji-gps-watch-reader-4.7_win.z)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.7_win.zip] (kalenji-gps-watch-reader-4.7_win.zip)<br/>
  _**Release date**_: Apr 4, 2014<br/>
  _**Size**_: 9.7 MB<br/>
  _**SHA1 checksum**_: 52596f8d1a8b26c1f14f8197177ee705d7e067eb
@@ -70,7 +70,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.6**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.6_win.zip] (kipalenji-gps-watch-reader-4.6_win.z)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.6_win.zip] (kalenji-gps-watch-reader-4.6_win.zip)<br/>
  _**Release date**_: Jan 13, 2014<br/>
  _**Size**_: 9.7 MB<br/>
  _**SHA1 checksum**_: a823a40b3d6649a1752e59727b6c854ec20b6e26 
@@ -79,7 +79,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.5**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.5_win.zip] (kipalenji-gps-watch-reader-4.5_win.z)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.5_win.zip] (kalenji-gps-watch-reader-4.5_win.zip)<br/>
  _**Release date**_: Dec 29, 2013<br/>
  _**Size**_: 9.7 MB<br/>
  _**SHA1 checksum**_: 54b4819b3e30177ad4d4840e62141e44a6ad5eac
@@ -89,7 +89,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.4**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.4_win.zip] (kipalenji-gps-watch-reader-4.4_win.z)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.4_win.zip] (kalenji-gps-watch-reader-4.4_win.zip)<br/>
  _**Release date**_: Aug 28, 2013<br/>
  _**Size**_: 9.5 MB<br/>
  _**SHA1 checksum**_: 8a05bd502ddf327a2490499f9a078862455cf7cb
@@ -100,7 +100,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.9**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.9.tar.gz] (kgzalenji-gps-watch-reader-4.9.tar.)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.9.tar.gz] (kalenji-gps-watch-reader-4.9.tar.gz)<br/>
  _**Release date**_: Aug 19, 2014<br/>
  _**Size**_: 56 kB<br/>
  _**SHA1 checksum**_: 21f907c62ddda6ef2fd1b3f6bc1c24c01a3ca34e
@@ -109,7 +109,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.8**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.8.tar.gz] (kgzalenji-gps-watch-reader-4.8.tar.)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.8.tar.gz] (kalenji-gps-watch-reader-4.8.tar.gz)<br/>
  _**Release date**_: Aug 3, 2014<br/>
  _**Size**_: 56 kB<br/>
  _**SHA1 checksum**_: 4b55de4ae653aa5ff2a6dd4f03817a297b302afc
@@ -118,7 +118,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.7**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.7.tar.gz] (kgzalenji-gps-watch-reader-4.7.tar.)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.7.tar.gz] (kalenji-gps-watch-reader-4.7.tar.gz)<br/>
  _**Release date**_: Apr 4, 2014<br/>
  _**Size**_: 56 kB<br/>
  _**SHA1 checksum**_: be017c4114fdc50959d16eb8fd17986814673347
@@ -127,7 +127,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.6**
 
- _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.6.tar.gz] (kgzalenji-gps-watch-reader-4.6.tar.)<br/>
+ _**Link**_: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.6.tar.gz] (kalenji-gps-watch-reader-4.6.tar.gz)<br/>
  _**Release date**_: Jan 13, 2014<br/>
  _**Size**_: 44.1 kB<br/>
  _**SHA1 checksum**_: 1054e3cf653e30a325e316f2bb089a6b23e0c25f
@@ -136,7 +136,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.5**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.5.tar.gz]_ (kzalenji-gps-watch-reader-4.5.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.5.tar.gz]_ (kalenji-gps-watch-reader-4.5.tar.gz)<br/>
  _**Release date**_: Dec 29, 2013<br/>
  _**Size**_: 44.1 kB<br/>
  _**SHA1 checksum**_: 0f564d97ab32b75407712bdd6708ef04143b60ff
@@ -146,7 +146,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.4**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.4.tar.gz]_ (kzalenji-gps-watch-reader-4.4.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.4.tar.gz]_ (kalenji-gps-watch-reader-4.4.tar.gz)<br/>
  _**Release date**_: Aug 26, 2013<br/>
  _**Size**_: 38.6 kB<br/>
  _**SHA1 checksum**_: 45c0a850c955ffb5c59bd1efa26622143aa79894
@@ -156,7 +156,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.3**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.3.tar.gz]_ (kzalenji-gps-watch-reader-4.3.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.3.tar.gz]_ (kalenji-gps-watch-reader-4.3.tar.gz)<br/>
  _**Release date**_: Mar 26, 2013<br/>
  _**Size**_: 37.1 kB<br/>
  _**SHA1 checksum**_: 26c0e07b014512bec8d26d3b8990ca5741c8b05a
@@ -165,7 +165,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.2**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.2.tar.gz]_ (kzalenji-gps-watch-reader-4.2.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.2.tar.gz]_ (kalenji-gps-watch-reader-4.2.tar.gz)<br/>
  _**Release date**_: Mar 17, 2013<br/>
  _**Size**_: 35.9 kB<br/>
  _**SHA1 checksum**_: 1dd12f22415ccce725177b40212fe6e7f680d8d4
@@ -174,7 +174,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.1**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.1.tar.gz]_ (kzalenji-gps-watch-reader-4.1.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.1.tar.gz]_ (kalenji-gps-watch-reader-4.1.tar.gz)<br/>
  _**Release date**_: Feb 6, 2013<br/>
  _**Size**_: 36.6 kB<br/>
  _**SHA1 checksum**_: dbdac1f0b18936d551498bfe1727efbfd483d25d
@@ -183,7 +183,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 4.0**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.0.tar.gz]_ (kzalenji-gps-watch-reader-4.0.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.0.tar.gz]_ (kalenji-gps-watch-reader-4.0.tar.gz)<br/>
  _**Release date**_: Jan 16, 2013<br/>
  _**Size**_: 36.5 kB<br/>
  _**SHA1 checksum**_: d21f829251368e70fa8cf253ab090b1a9bface4e
@@ -195,7 +195,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 3.1**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-3.1.tar.gz]_ (kzalenji-gps-watch-reader-3.1.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-3.1.tar.gz]_ (kalenji-gps-watch-reader-3.1.tar.gz)<br/>
  _**Release date**_: Jan 3, 2013<br/>
  _**Size**_: 26.5 kB<br/>
  _**SHA1 checksum**_: 9bdc81a56b030dfe2db4f90328f18eb1f0d5b0ce
@@ -204,7 +204,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 3.0**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-3.0.tar.gz]_ (kzalenji-gps-watch-reader-3.0.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-3.0.tar.gz]_ (kalenji-gps-watch-reader-3.0.tar.gz)<br/>
  _**Release date**_: Feb 23, 2012<br/>
  _**Size**_: 26.4 kB<br/>
  _**SHA1 checksum**_: e570568dbc03af013095a1af786692502463b7f1
@@ -217,7 +217,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 2.0**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-2.0.tar.gz]_ (kzalenji-gps-watch-reader-2.0.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-2.0.tar.gz]_ (kalenji-gps-watch-reader-2.0.tar.gz)<br/>
  _**Release date**_: Jan 28, 2012<br/>
  _**Size**_: 23.8 kB<br/>
  _**SHA1 checksum**_: 7952ef81ae5c5c4c218656aebcded81ad946d3c1
@@ -226,7 +226,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 1.0**
 
- _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-1.0.tar.gz]_ (kzalenji-gps-watch-reader-1.0.tar.g)<br/>
+ _**Link**: [https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-1.0.tar.gz]_ (kalenji-gps-watch-reader-1.0.tar.gz)<br/>
  _**Release date**_: Jan 5, 2012<br/>
  _**Size**_: 10.1 kB<br/>
  _**SHA1 checksum**_: bde18addc0ab40014b7f9e9a67f2a6a5d0d34ef3

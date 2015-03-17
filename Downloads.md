@@ -219,9 +219,9 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
 **Version 2.0**
 
- _**Link**_: [kalenji-gps-watch-reader-2.0.tar.gz] (https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-2.0.tar.gz)
- _**Release date**_: Jan 28, 2012
- _**Size**_: 23.8 kB
+ _**Link**_: [kalenji-gps-watch-reader-2.0.tar.gz] (https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-2.0.tar.gz)<br/>
+ _**Release date**_: Jan 28, 2012<br/>
+ _**Size**_: 23.8 kB<br/>
  _**SHA1 checksum**_: 7952ef81ae5c5c4c218656aebcded81ad946d3c1
 
   Massive redesign since version 1. Provides various filters and outputs. Also includes some bug fixes.

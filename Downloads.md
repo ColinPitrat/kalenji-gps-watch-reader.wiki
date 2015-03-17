@@ -66,7 +66,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**SHA1 checksum**_: 52596f8d1a8b26c1f14f8197177ee705d7e067eb
 
   Support of On Move 710 and On Move 100.<br/>
-  Improve HTML !GoogleMap output by adding graphs and linking them to the map.
+  Improve HTML GoogleMap output by adding graphs and linking them to the map.
 
 **Version 4.6**
 
@@ -75,7 +75,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**Size**_: 9.7 MB<br/>
  _**SHA1 checksum**_: a823a40b3d6649a1752e59727b6c854ec20b6e26 
 
-  Repair the !FixElevation filter.
+  Repair the FixElevation filter.
 
 **Version 4.5**
 
@@ -132,7 +132,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**Size**_: 44.1 kB<br/>
  _**SHA1 checksum**_: 1054e3cf653e30a325e316f2bb089a6b23e0c25f
 
-  Repair the !FixElevation filter.
+  Repair the FixElevation filter.
 
 **Version 4.5**
 

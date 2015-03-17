@@ -14,10 +14,10 @@ In menu Options, click on List All Devices:
 ![List devices](https://kalenji-gps-watch-reader.googlecode.com/files/zadig_list_devices.png)
 
 Then choose the device corresponding to your watch. As the name may not be very explicit, you can try the "List All Devices" with and without the watch plugged to check which device appears.  
-[Choose device](https://kalenji-gps-watch-reader.googlecode.com/files/zadig_choose_device.png)
+![Choose device](https://kalenji-gps-watch-reader.googlecode.com/files/zadig_choose_device.png)
 
 You can check vendor ID and product ID to be sure this corresponds to your watch. Then click on "Install Driver" button.
-[Install driver](https://kalenji-gps-watch-reader.googlecode.com/files/zadig_install_driver.png)
+![Install driver](https://kalenji-gps-watch-reader.googlecode.com/files/zadig_install_driver.png)
 
 #3 - Creation of configuration file
 

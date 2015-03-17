@@ -8,9 +8,13 @@ Installation is straigt forward. Just allow the software to run (if asked) and a
 #Producing dumps
 
 To produce the dump of an import, you just need to:
+
 **1- launch USBPcapCMD.exe**
+
 It is in the directory you choose during the installation (by default C:\Program Files\USBPcap)
+
 **2- select the device corresponding to your watch**
+
 If you don't know which one it is, run USBPcap a first time without your device plugged. Then plug your device and run USBPcap again. Compare both output. The device that appeared is yours.
 
 Just type the number of the tree containing your device. For example if you have this output:
@@ -50,10 +54,15 @@ Just type the number of the tree containing your device. For example if you have
               Smart card filter driver
 
 and your device is **STM32 Virtual COM Port**, then press 3.
+
 **3- choose a file name**
+
 Use a significant name and put the .pcap extension in it.
+
 **4- do the import from your device normally**
+
 But before everything, unplug your device and replug it. This will allow to capture any initialization that would be done immediately after the device being plugged.
+
 **5- once the import is finished, go back to USBPcapCMD.exe window and press Ctrl-C.**
 
 The dump will be in the file with the name you gave at step 3.

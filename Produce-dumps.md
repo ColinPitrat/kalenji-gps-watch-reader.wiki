@@ -1,3 +1,5 @@
+How to produce dumps for the reverse engineering of a device
+
 #Software required
 
 You need to install USBPcap in order to produce dumps. You can find it here:

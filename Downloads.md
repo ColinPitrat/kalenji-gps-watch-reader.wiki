@@ -1,22 +1,16 @@
 #Introduction
 
 Although git version should always be working well and contains the most advanced features, you may want to use a stable release.
-You'll find it here !
+Since the migration to GitHub, releases are available here:
+https://github.com/ColinPitrat/kalenji-gps-watch-reader/releases/
 
 It is possible to benefit from improvements of a newer version for all the sessions you already imported even if you removed them from your watch as long as you had logs activated. You just need to use -i command line option with the log files that should be in the subdirectory 'logs' of your import directory. 
 
-#Latest release - version 4.9
+#Older releases (from Google Code - may disappear one day)
 
-##Source code packages
+#Windows versions
 
- _**Link**_: [kalenji-gps-watch-reader-4.9.2.tar.gz] (https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.9.2.tar.gz)<br/>
- _**Release date**_: Nov 8, 2014<br/>
- _**Size**_: 56 kB<br/>
- _**SHA1 checksum**_: e97528e02c580810589b974a538713003395b070
-
- Fix issue 41.
-
-##Windows version
+**Version 4.9.2**
 
  _**Link**_: [kalenji-gps-watch-reader-4.9.2_win.zip] (https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/win/kalenji-gps-watch-reader-4.9.1_win.zip)<br/>
  _**Release date**_: Nov 8, 2014<br/>
@@ -24,12 +18,6 @@ It is possible to benefit from improvements of a newer version for all the sessi
  _**SHA1 checksum**_: 61bd39a54e6735d656b71edf2b63f99ed493cd29
 
   Fix issue 41.
-
----
-
-#Older releases
-
-#Windows versions
 
 **Version 4.9.1**
 
@@ -97,6 +85,15 @@ It is possible to benefit from improvements of a newer version for all the sessi
   First kalenji_reader version delivered for Windows.
 
 ##Source code
+
+**Version 4.9.2**
+
+ _**Link**_: [kalenji-gps-watch-reader-4.9.2.tar.gz] (https://kalenji-gps-watch-reader.googlecode.com/svn/downloads/sources/kalenji-gps-watch-reader-4.9.2.tar.gz)<br/>
+ _**Release date**_: Nov 8, 2014<br/>
+ _**Size**_: 56 kB<br/>
+ _**SHA1 checksum**_: e97528e02c580810589b974a538713003395b070
+
+ Fix issue 41.
 
 **Version 4.9**
 

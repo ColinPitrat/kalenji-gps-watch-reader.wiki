@@ -117,7 +117,8 @@ Outputs can be:
   * **GoogleStaticMap**: a file containing an URL using Google API to produce a static picture of the route. As the API limit URL size, it is a simplified version for long routes
   * **KML**: a KML file readable, among others, by GoogleEarth
   * **CSV**: a CSV (comma separated values) file with one line per point of measure and only two columns: time and distance. The main purpose of this format is to compare sessions using create_comparison_curve.sh script.
-  * **Kalenji**: export route to the watch 
+  * **Kalenji**: export route to the watch with watches using the Kalenji driver (cf list above).
+  * **OnMove710**: export route to the watch with OnMove510 and OnMove710 watches
 
 ###GPX output options
 **Name:** gpx_extensions

@@ -27,11 +27,20 @@ Of course, only one single source and one single device can be used at a time. B
     Device = GPX
     Output = KML
 
+##Continuous integration
+
+There is a continuous integration pipeline on travis:
+https://travis-ci.org/ColinPitrat/kalenji-gps-watch-reader
+
 ##Code source organisation
 
 At the root of the Git repository, you can find a few files with self-explanatory names and two directories:
-  * **src** that contains the source of the software
-  * **protocol** that contains reverse engineering information about the protocols of the supported devices
+  * **src** contains the source of the software
+  * **test** contains tests to avoid introducing regressions in the software:
+     * **test/unit** contains unit tests written using gtest framework. This allows to easily validate a small piece of the software (a function, a class ...)
+     * **test/integrated** contains integrated tests using a very simple handmade framework. This allows to validate complete scenarii of kalenji_reader execution.
+  * **delivery** contains the script allowing to make a delivery. You'll probably won't need that ...
+  * **scripts** contains some helper scripts to simplify usage of kalenji_reader. They can also serve as examples or as a basis to be customized for your own specific needs.
 
 ###Layers
 

@@ -29,6 +29,15 @@ To only import new sessions by default, you can put the following in your config
 
     import=new
 
+###Support of OnMove 200
+OnMove 200 is recognized as USB mass storage device. You should be able to configure your computer to automatically mount it at some place of your choice. Files are in a subdirectory DATA.
+The watch doesn't provide elevation information, therefore it must be retrieved from Internet (using Google Elevation API). It doesn't provide instant speed either, that can be computed with a filter.
+Then put the following in your configuration file:
+
+    source=Path
+    path=/mnt/point/of/your/device/DATA
+    filters=FixElevation,ComputeInstantSpeed
+
 ###Support of OnMove 510 and OnMove 710
 OnMove 510 and 710 are recognized as USB mass storage device. You should be able to configure your computer to automatically mount it at some place of your choice. 
 Then put the following in your configuration file:

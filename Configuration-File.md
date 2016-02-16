@@ -21,12 +21,14 @@ Alternatively, you place and name your file however/wherever you want and pass i
 ##Options available
 
 ###Support of OnMove100
+OnMove100 vendorId/deviceId collides with other watches, therefore it is necessary to specify the device name on command line or in the configuration file.
 OnMove100 doesn't offer the possibility to delete sessions. The memory management is automatic, the watch erasing the oldest session to record a new one when it's full.
 
 **In order to not loose data**, download regularly sessions from your watch to your computer.
 
 To only import new sessions by default, you can put the following in your configuration file:
 
+    device=OnMove100
     import=new
 
 ###Support of OnMove 200
@@ -59,6 +61,7 @@ Supported devices are:
   * **Kalenji**: For W Kalenji 300 GPS, CW Kalenji 700 GPS, On Move 500, On Move 700 and Keymaze 700 Trail
   * **Keymaze**: For Keymaze 500 and Keymaze 700
   * **OnMove100**: For On Move 100
+  * **OnMove200**: For On Move 200
   * **OnMove710**: For On Move 510 and On Move 710
   * **PylePGSPW1**: For Pyle PGSPW1
   * **GPX**: For GPX files
@@ -109,7 +112,7 @@ Available filters are:
   * **NullHeartrate**: Replace null heartrate measures by previous non-null value (usefull on some devices in case of temporary communication issues between heartrate sensor and watch)
   * **FixElevation**: Uses Google Elevation API to correct the elevation of points based on geographical information. Note that there is a limitation of 25 000 points per day, which corresponds to nearly 7 hours with the best "resolution" (one point per second) 
   * **ComputeSessionStats**: Calculate duration, distance, average speed, max speed, ascent and descent using the raw information from points of the session.
-  * **ComputeInstantSpeed**: Compute the instant speed for each point based on the distance (computed from coordinates) and the time. This is usefull on OnMove100 for which the data from the watch seems invalid (average speed instead of instant speed).
+  * **ComputeInstantSpeed**: Compute the instant speed for each point based on the distance (computed from coordinates) and the time. This is usefull on OnMove100 for which the data from the watch seems invalid (average speed instead of instant speed) and OnMove200 that doesn't seem to provide the data at all.
   * **ReducePoints**: Remove some points so that the route contains less than 200 points after the operation. This is useful before exporting a route to the watch. This keeps points considered as important (with comment in a GPX file) and remove points where they are not far from being aligned (the notion of "not far" adapting dynamically to reach the 200 limit).
 
 ###Outputs

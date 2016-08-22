@@ -24,9 +24,11 @@ Note: replace 10.10 with whatever is the latest OS X version appearing listed un
 
 Build kalenji_reader
 
-`git clone https://github.com/ColinPitrat/kalenji-gps-watch-reader.git
+```
+git clone https://github.com/ColinPitrat/kalenji-gps-watch-reader.git
 cd kalenji-gps-watch-reader
-make`
+make
+```
 
 # Using
 

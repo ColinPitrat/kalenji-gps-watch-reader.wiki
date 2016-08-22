@@ -1,3 +1,5 @@
+Special thanks to [Fernando Birra](https://github.com/fpb) for finding out and testing how to do it.
+
 # Building
 
 Install xcode command line tools

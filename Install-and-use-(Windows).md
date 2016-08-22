@@ -51,6 +51,7 @@ For On Move 510 and 710 you'll also need to precise where the watch is mounted a
 #4 - Usage
 
 Just launch kalenji_reader.exe. You can create a shortcut to it to ease its usage.
+See [instructions for Linux](https://github.com/ColinPitrat/kalenji-gps-watch-reader/wiki/Install-and-use-(Linux)#on-move-510-and-710) for more details.
 
 #5 - Uninstall WinUSB driver
 

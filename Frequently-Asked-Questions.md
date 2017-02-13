@@ -45,7 +45,7 @@ Well, two possibilities. Either your watch is not correctly plugged, but if you 
 
 ###libusb couldn't open USB device /dev/bus/usb/XXX/YYY: Permission denied.
 
-You're running kalenji_reader as a user that doesn't have necessary permissions on the USB device. There are three solutions:
+You're running kalenji_reader as a user that doesn't have necessary permissions on the USB device. There are three solutions (the last one being the recommended one):
 
   * you can run it as root
   * you can change permissions on /dev/bus/usb/XXX/YYY as root by running:
@@ -54,4 +54,4 @@ chmod a+rw /dev/bus/usb/XXX/YYY
 
 However this will be lost after each reboot.
 
-  * you can find how to configure permissions on USB devices in your distributions. This will usually consist in modifying udev configuration
+  * you can configure proper permissions on USB devices. In most distributions, this can be done by copying the file [etc/10-kalenji-udev.rules](https://github.com/ColinPitrat/kalenji-gps-watch-reader/blob/master/etc/10-kalenji-udev.rules) to /etc/udev/rules.d/ 

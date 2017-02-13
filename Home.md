@@ -34,7 +34,7 @@ make
 
 For USB mass storage watches (OnMove200, OnMove510 and OnMove710) you then need to configure the path where the watch content is available. See [configuration file documentation](https://github.com/ColinPitrat/kalenji-gps-watch-reader/wiki/Configuration-File#options-available) for more details.
 
-For other watches, you have to ensure the permissions are properly set on the device before you plug them. On most distribution, simply copy etc/10-kalenji-udev.rules to /etc/udev/rules.d as root:
+For other watches, you have to ensure the permissions are properly set on the device before you plug them. On most distribution, simply copy `etc/10-kalenji-udev.rules` to `/etc/udev/rules.d` as root:
 
 ```
 cp etc/10-kalenji-udev.rules /etc/udev/rules.d

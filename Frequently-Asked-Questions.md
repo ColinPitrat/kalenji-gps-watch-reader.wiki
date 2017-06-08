@@ -68,4 +68,4 @@ Unfortunately, generating maps using GoogleMaps now requires a Google API Key. T
 
 * When the result is displayed, copy/paste the string you obtain (40 alpha-numerical characters, something like "VBjwgLpgMXmMggdKJZaH4Yn5cRP4TTLYU9ZuP9cL") in your configuration file for the value of `google_api_key`
 
-    google_api_key=VBjwgLpgMXmMggdKJZaH4Yn5cRP4TTLYU9ZuP9cL
+        google_api_key=VBjwgLpgMXmMggdKJZaH4Yn5cRP4TTLYU9ZuP9cL

@@ -1,8 +1,8 @@
-#1 - Installation of kalenji_reader
+# 1 - Installation of kalenji_reader
 
 Unzip the content of the archive in the directory of your choice.
 
-#2 - Installation of WinUSB driver
+# 2 - Installation of WinUSB driver
 
 **This step is not needed (in fact, it MUST NOT BE DONE) for On Move 510 and On Move 710 watches**
 
@@ -19,7 +19,7 @@ Then choose the device corresponding to your watch. As the name may not be very 
 You can check vendor ID and product ID to be sure this corresponds to your watch. Then click on "Install Driver" button.
 ![Install driver](https://kalenji-gps-watch-reader.googlecode.com/files/zadig_install_driver.png)
 
-#3 - Creation of configuration file
+# 3 - Creation of configuration file
 
 Check where your USERPROFILE directory is. 
 You can do this by running a command line:
@@ -48,12 +48,12 @@ For On Move 510 and 710 you'll also need to precise where the watch is mounted a
     source=Path
     path=E:
 
-#4 - Usage
+# 4 - Usage
 
 Just launch kalenji_reader.exe. You can create a shortcut to it to ease its usage.
 See [instructions for Linux](https://github.com/ColinPitrat/kalenji-gps-watch-reader/wiki/Install-and-use-(Linux)#on-move-510-and-710) for more details.
 
-#5 - Uninstall WinUSB driver
+# 5 - Uninstall WinUSB driver
 
 To uninstall WinUSB driver, go in Control Panel, in Device Manager. Look for your USB device (under Universal Serial Bus controllers).
 

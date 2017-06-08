@@ -1,4 +1,4 @@
-#Installing from Git
+# Installing from Git
 
 To retrieve sources from git repository and build the software, you can use the following commands:
 
@@ -20,13 +20,13 @@ Additionally, if you want to build in debug mode (for reporting a bug or develop
  * gtest
  * gcov
 
-#On Move 510 and 710
+# On Move 510 and 710
 
 On Move 510 and On Move 710 watches are handled as USB mass storage devices so they require a specific configuration.
 
 You need to either give the path to the mount point where the watch content is available with -p option or specify it using path option in your configuration file (see ConfigurationFile for details).
 
-#Importing sessions from the watch
+# Importing sessions from the watch
 
 By default, data is imported in /tmp/kalenji_import. You can modify it by editing your [[Configuration File]]. If the directory doesn't exist, it will be created.
 
@@ -36,7 +36,7 @@ By default, data is imported in /tmp/kalenji_import. You can modify it by editin
 
 GPX files created can be imported in your favorite software.
 
-#Exporting route to the watch
+# Exporting route to the watch
 
 This is supported for the following devices:
   * W Kalenji 300 GPS
@@ -55,7 +55,7 @@ Note that the same kind of command can be used with different -o option to conve
 
 See [[Frequently Asked Questions]] for how to create a GPX file.
 
-#Debug mode
+# Debug mode
 
 In case you encounter a core and you want to report it, you will need to use debug mode to produce a file containing debug information. You may want to build a separate version from the software in a different directory to ensure you have the last version and to not interfere with your usual working directories and configuration.
 

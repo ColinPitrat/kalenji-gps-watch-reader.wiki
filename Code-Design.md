@@ -1,6 +1,6 @@
-#Overview of the architecture of the software for developpers
+# Overview of the architecture of the software for developpers
 
-##Introduction
+## Introduction
 
 This software is organized in layers. The usual data flow is the following:
 
@@ -8,7 +8,7 @@ Source -> Device -> Bom -> Filters -> Output
 
 Of course, only one single source and one single device can be used at a time. Bom stands for business object model and is the internal representation of the data used by kalenji_reader. Multiple filters and multiple output can be used. All filters will be applied to the data in the order defined. The resulting data will be sent to all outputs. 
 
-###Examples
+### Examples
 
 **Import from a Kalenji GPS watch**
 
@@ -27,12 +27,12 @@ Of course, only one single source and one single device can be used at a time. B
     Device = GPX
     Output = KML
 
-##Continuous integration
+## Continuous integration
 
 There is a continuous integration pipeline on travis:
 https://travis-ci.org/ColinPitrat/kalenji-gps-watch-reader
 
-##Code source organisation
+## Code source organisation
 
 At the root of the Git repository, you can find a few files with self-explanatory names and two directories:
   * **src** contains the source of the software
@@ -42,7 +42,7 @@ At the root of the Git repository, you can find a few files with self-explanator
   * **delivery** contains the script allowing to make a delivery. You'll probably won't need that ...
   * **scripts** contains some helper scripts to simplify usage of kalenji_reader. They can also serve as examples or as a basis to be customized for your own specific needs.
 
-###Layers
+### Layers
 
 In src, there are directories corresponding to code layers. The following is true for all layers except bom:
   * objects are in a namespace having the same name as the directory
@@ -52,7 +52,7 @@ In src, there are directories corresponding to code layers. The following is tru
   * Each object use DECLARE_XXX in its class declaration and REGISTER_XXX in its class definition to register the object
   * Each object has a method getName that returns the name that refers to the object. It is advised to return the class name.
 
-###Registration internals
+### Registration internals
 
 The registration is transparent for someone who wants to implement a new layer, but for those that are interested, here is how registration works.
 
@@ -61,7 +61,7 @@ Directly in src, there is a file Registry.h defining two template classes: Layer
 **LayerRegistry** is a singleton (one per layer) mapping objects names to an instance of the corresponding class. 
 **LayerRegistrer** is a class that has a constructor that will register an object of its 2nd template paramater in the registry corresponding to its 1st template parameter using the method getName as the key
 
-##Implementing a new device/filter/output
+## Implementing a new device/filter/output
 
 To implement a new device, filter or output, the only thing to do is to add one class in the corresponding layer. This class must inherit from the interface of the layer and implement all the virtual method defined in it. Interfaces for device, filter and output are defined respectively in device/Device.h filter/Filter.h and output/Output.h
 

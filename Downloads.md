@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 Although git version should always be working well and contains the most advanced features, you may want to use a stable release.
 Since the migration to GitHub, releases are available here:
@@ -6,9 +6,9 @@ https://github.com/ColinPitrat/kalenji-gps-watch-reader/releases/
 
 It is possible to benefit from improvements of a newer version for all the sessions you already imported even if you removed them from your watch as long as you had logs activated. You just need to use -i command line option with the log files that should be in the subdirectory 'logs' of your import directory. 
 
-#Older releases (from Google Code - may disappear one day)
+# Older releases (from Google Code - may disappear one day)
 
-#Windows versions
+# Windows versions
 
 **Version 4.9.2**
 
@@ -84,7 +84,7 @@ It is possible to benefit from improvements of a newer version for all the sessi
 
   First kalenji_reader version delivered for Windows.
 
-##Source code
+## Source code
 
 **Version 4.9.2**
 

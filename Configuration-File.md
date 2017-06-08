@@ -1,6 +1,6 @@
-#About configuration file
+# About configuration file
 
-##Where to place your configuration file
+## Where to place your configuration file
 
 You can modify the default behavior of kalenji_reader by creating a configuration file and setting your preferences in it.
 
@@ -18,9 +18,9 @@ For example, on Windows 7, for a user called toto:
 
 Alternatively, you place and name your file however/wherever you want and pass it to kalenji_reader by using -c option.
 
-##Options available
+## Options available
 
-###Support of OnMove100
+### Support of OnMove100
 OnMove100 vendorId/deviceId collides with other watches, therefore it is necessary to specify the device name on command line or in the configuration file.
 OnMove100 doesn't offer the possibility to delete sessions. The memory management is automatic, the watch erasing the oldest session to record a new one when it's full.
 
@@ -31,7 +31,7 @@ To only import new sessions by default, you can put the following in your config
     device=OnMove100
     import=new
 
-###Support of OnMove 200
+### Support of OnMove 200
 OnMove 200 is recognized as USB mass storage device. You should be able to configure your computer to automatically mount it at some place of your choice. Files are in a subdirectory DATA.
 The watch doesn't provide elevation information, therefore it must be retrieved from Internet (using Google Elevation API). It doesn't provide instant speed either, that can be computed with a filter.
 Then put the following in your configuration file:
@@ -40,14 +40,14 @@ Then put the following in your configuration file:
     path=/mnt/point/of/your/device/DATA
     filters=FixElevation,ComputeInstantSpeed
 
-###Support of OnMove 510 and OnMove 710
+### Support of OnMove 510 and OnMove 710
 OnMove 510 and 710 are recognized as USB mass storage device. You should be able to configure your computer to automatically mount it at some place of your choice. 
 Then put the following in your configuration file:
 
     source=Path
     path=/mnt/point/of/your/device
 
-###Device type
+### Device type
 **Name:** device
 
 **Default value:** auto
@@ -66,7 +66,7 @@ Supported devices are:
   * **PylePGSPW1**: For Pyle PGSPW1
   * **GPX**: For GPX files
 
-###Output directory
+### Output directory
 **Name:** directory
 
 **Default value:** /tmp/kalenji_import
@@ -75,7 +75,7 @@ You can configure the directory where the imported file will be put. For example
 
     directory=/home/toto/Running
 
-###Default import behavior
+### Default import behavior
 **Name:** import
 
 **Default value:** new
@@ -88,7 +88,7 @@ You can decide whether you prefer to:
   * import only sessions for which not all output formats requested already exist
     import=new
 
-###Default trigger type
+### Default trigger type
 **Name:** trigger
 
 **Default value:** manual
@@ -100,7 +100,7 @@ The information of the kind of event that triggered the end of a lap is, as far 
   * **location**: a given location being reached (not possible with those watch)
   * **hr**: a given heartrate being reached (not possible with those watch)
 
-###Filters
+### Filters
 **Name:** filters
 
 **Default value:** UnreliablePoints,EmptyLaps
@@ -115,7 +115,7 @@ Available filters are:
   * **ComputeInstantSpeed**: Compute the instant speed for each point based on the distance (computed from coordinates) and the time. This is usefull on OnMove100 for which the data from the watch seems invalid (average speed instead of instant speed) and OnMove200 that doesn't seem to provide the data at all.
   * **ReducePoints**: Remove some points so that the route contains less than 200 points after the operation. This is useful before exporting a route to the watch. This keeps points considered as important (with comment in a GPX file) and remove points where they are not far from being aligned (the notion of "not far" adapting dynamically to reach the 200 limit).
 
-###Outputs
+### Outputs
 **Name:** outputs
 
 **Default value:** GPX,GoogleMap
@@ -132,7 +132,7 @@ Outputs can be:
   * **Kalenji**: export route to the watch with watches using the Kalenji driver (cf list above).
   * **OnMove710**: export route to the watch with OnMove510 and OnMove710 watches
 
-###GPX output options
+### GPX output options
 **Name:** gpx_extensions
 
 **Default value:** gpxdata
@@ -145,7 +145,7 @@ If set to **gpxtpx**, gpxtpx extension is used to encode heartrate information f
 
 The variable can be set to **gpxdata,gpxtpx** in order to encode data using both extensions.
 
-###TCX output options
+### TCX output options
 **Name:** tcx_sport
 
 **Default value:** Running
@@ -155,7 +155,7 @@ Activity to use to categorize the session in TCX file format. Should be one of:
   * **Biking**
   * **Other**
 
-###Log transactions
+### Log transactions
 **Name:** log_transactions
 
 **Default value:** yes
@@ -164,7 +164,7 @@ If set to yes, the raw information read from the watch is logged in hexadecimal 
 
 By default, the log files are created in a subdirectory logs of the output directory but this can be configured with configuration variable described next.
 
-###Log transactions directory
+### Log transactions directory
 **Name:** log_transactions_directory
 
 **Default value:** logs subdirectory in output directory

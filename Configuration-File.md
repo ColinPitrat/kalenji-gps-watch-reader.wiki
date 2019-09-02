@@ -61,7 +61,7 @@ Supported devices are:
   * **Kalenji**: For W Kalenji 300 GPS, CW Kalenji 700 GPS, On Move 500, On Move 700 and Keymaze 700 Trail
   * **Keymaze**: For Keymaze 500 and Keymaze 700
   * **OnMove100**: For On Move 100
-  * **OnMove200**: For On Move 200
+  * **OnMove200**: For On Move 200 and On Move 500 HRM
   * **OnMove710**: For On Move 510 and On Move 710
   * **PylePGSPW1**: For Pyle PGSPW1
   * **GPX**: For GPX files

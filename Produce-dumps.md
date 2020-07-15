@@ -1,13 +1,13 @@
 How to produce dumps for the reverse engineering of a device
 
-#Software required
+# Software required
 
 You need to install USBPcap in order to produce dumps. You can find it here:
 http://desowin.org/usbpcap/index.html
 
 Installation is straigt forward. Just allow the software to run (if asked) and accept licence terms. Remember where you put it (by default in C:\Program Files\USBPcap) 
 
-#Producing dumps
+# Producing dumps
 
 To produce the dump of an import, you just need to:
 
@@ -69,7 +69,7 @@ But before everything, unplug your device and replug it. This will allow to capt
 
 The dump will be in the file with the name you gave at step 3.
 
-#What dumps to produce
+# What dumps to produce
 
 In order to ease reverse engineering, it's a good idea to produce at least 3 dumps:
  * One where there is no session on the watch
